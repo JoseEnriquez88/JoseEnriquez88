@@ -47,10 +47,6 @@ Full-stack developer with 3+ years shipping web apps in production for clients i
 ### `[ activity ]`
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=JoseEnriquez88&show_icons=true&hide_border=true&border_radius=12&bg_color=0f0e0e&title_color=f5f5f5&icon_color=f5f5f5&text_color=adadad&include_all_commits=true" height="160" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseEnriquez88&layout=compact&hide_border=true&border_radius=12&bg_color=0f0e0e&title_color=f5f5f5&text_color=adadad&langs_count=6" height="160" alt="Top languages" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseEnriquez88/JoseEnriquez88/output/github-contribution-grid-snake-dark.svg?v=1" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoseEnriquez88/JoseEnriquez88/output/github-contribution-grid-snake.svg?v=1" />
