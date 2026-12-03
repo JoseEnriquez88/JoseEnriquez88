@@ -44,15 +44,6 @@ Full-stack developer with 3+ years shipping web apps in production for clients i
 ![](https://img.shields.io/badge/%2BGITHUB_ACTIONS-f5f5f5?style=flat-square)
 ![](https://img.shields.io/badge/%2BVERCEL-f5f5f5?style=flat-square)
 
-### `[ activity ]`
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseEnriquez88/JoseEnriquez88/output/github-contribution-grid-snake-dark.svg?v=1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoseEnriquez88/JoseEnriquez88/output/github-contribution-grid-snake.svg?v=1" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/JoseEnriquez88/JoseEnriquez88/output/github-contribution-grid-snake.svg?v=1" />
-</picture>
-
 <br/><br/>
 
 **[☞ SEE MY WORK](https://www.enriquezjose.com)**
