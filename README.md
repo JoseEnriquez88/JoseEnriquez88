@@ -46,8 +46,8 @@ Full-stack developer with 3+ years shipping web apps in production for clients i
 
 <br/><br/>
 
-**[☞ SEE MY WORK](https://www.enriquezjose.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1b1b,100:0f0e0e&height=60&section=footer" width="100%" alt="" />
+<p align="center">
+  <a href="https://www.enriquezjose.com"><b>☞ SEE MY WORK</b></a>
+</p>
 
 </div>
